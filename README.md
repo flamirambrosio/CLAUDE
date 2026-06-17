@@ -1,6 +1,6 @@
 # CLAUDE
 
-This repositry is a sandbox for learning how to use Claude Code and GitHub.
+This repository is a sandbox for learning how to use Claude Code and GitHub.
 
 ## Features
 
@@ -8,6 +8,6 @@ This repositry is a sandbox for learning how to use Claude Code and GitHub.
 - Review pull requests
 - Automate tasks
 
-## Getting Startet
+## Getting Started
 
 Clone the repo and start experimenting with Claude Code.
